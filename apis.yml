@@ -1,0 +1,30 @@
+aid: linkdrop-bio
+name: Linkdrop
+description: 'Linkdrop is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/linkdrop-bio/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-30'
+modified: '2026-12-30'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://linkdrop.bio/
+- type: Documentation
+  url: https://github.com/Jhinger/linkdrop-mcp/blob/main/docs/rest-api.md
+x-submission-notes: 'OWNER SUBMISSION. Link page, social replies and post scheduling. List TWO: the REST
+  API (base https://linkdrop.bio/api/v1, bearer key) and the MCP server https://linkdrop.bio/mcp. Setup
+  docs https://github.com/Jhinger/linkdrop-mcp/blob/main/docs/mcp-setup.md; llms.txt; /skill.md; /.well-known/oauth-protected-resource.
+  Owner publishes no OpenAPI.'
+x-submission-probe: 'probed 2026-12-30: REST reference on GitHub 200; MCP 401 (OAuth or key)'
